@@ -14,17 +14,17 @@ XPGN is a JSON format file with the following fields for each game position:
       shallowBest: UCI string of the shallowly calculated best move in the current position,
       shallowBestSan: SAN string of the shallowly calculated best move in the current position,
       shallowRegretCp: difference between cp and shallowCp (in centipawns),
-      white: an array representing current number of white pawns, knights, bishops, rooks, and queens in the current position     
+      white: array of the number of white pawns, knights, bishops, rooks, and queens in the current position     
       black: same as above but for black 
       whiteKing: a JSON object expressing the following aspects of king safety:
             rank: present king rank, 
             shield: friendly pawns directly in front of the king,
             open: how many of king's file and neighboring files currently lack pawn cover
-            near: see white/black fields above - this is similar but counts only enemy pieces two squares away from the king
+            near: like the white/black fields above but counts only enemy pieces within two squares of the K
       blackKing: same as above but for black,
       san: SAN string of current move,
       uci: UCI string of current move,
-      playedCp: centipawn eval of the result of the played(current) move,
+      playedCp: centipawn eval of the result of the played(current) move
 
 The idea behind these additions to the PGN format is to facilitate derivation of points of possible interest in a game based on
 "human" factors such as material imblanace, king safety, and disagreements between engine evals at different settings that could
