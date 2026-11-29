@@ -1,6 +1,6 @@
 *** XPGN Generator ***
 
-This is a python script to generate XPGN (eXpressive PGN) files from PGN (Portable Game Notation) chess files.
+This is a python script to generate XPGN (eXpressive PGN) files from PGN (Portable Game Notation).
 
 XPGN is a JSON format file with the following fields for each game position:
 
@@ -16,7 +16,7 @@ XPGN is a JSON format file with the following fields for each game position:
       shallowRegretCp: difference between cp and shallowCp (in centipawns),
       white: an array representing current number of white pawns, knights, bishops, rooks, and queens in the current position     
       black: same as above but for black 
-      whiteKing: json data:
+      whiteKing: a JSON object expressing the following aspects of king safety:
             rank: present king rank, 
             shield: friendly pawns directly in front of the king,
             open: how many of king's file and neighboring files currently lack pawn cover
