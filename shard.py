@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Split a monolithic XPGN file into one shard per match (Event + year).
 
-    python shard_xpgn.py assets/pgn/wc.xpgn.json assets/xpgn
+    python shard.py assets/pgn/wc.xpgn.json assets/xpgn
 
 Writes  <out>/index.json   engine info + each shard's id and games' headers
         <out>/m001.json    {"games": [...]} for one match, in original order
